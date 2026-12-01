@@ -1,0 +1,2 @@
+### The Translatables System
+This is a system that allows for fields that are displayed within the game to be translated. To use it you simply need to take the display field such as `displayedName` and add a language code to it. For example `_es` for Spanish. You can find a full table of all language codes [here](https://chaosyr.github.io/InscryptionAPI-Dev/wiki/localisation.html#default-languages).
